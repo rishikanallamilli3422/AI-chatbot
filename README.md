@@ -1,32 +1,31 @@
 # FAQ Chatbot
 
-A simple FAQ chatbot built using Python and JSON.
+A simple Streamlit FAQ chatbot that looks up answers in `faq.json`. It does
+not use an AI model or paid API.
 
-## Features
-
-- Accepts questions from the user.
-- Searches for matching questions in a JSON file.
-- Displays the corresponding answer.
-- Handles unknown questions.
-- Stops when the user types `exit`.
-
-## Project Structure
-
-- `chatbot.py` — Main chatbot logic
-- `faq.json` — Questions and answers
-
-## How to Run
+## Run locally
 
 1. Install Python 3.
-2. Open the project folder in the terminal.
-3. Run `python chatbot.py`.
-4. Enter a question or type `exit` to stop.
+2. Open this folder in a terminal.
+3. Install the app dependency:
 
-## Technologies Used
+   ```text
+   python -m pip install -r requirements.txt
+   ```
 
-- Python
-- JSON
+4. Start the app:
 
-## Cost
+   ```text
+   python -m streamlit run chatbot.py
+   ```
 
-Completely free. No external APIs or paid services required.
+5. Open the local URL printed in the terminal.
+
+## Deploy with Streamlit Community Cloud
+
+1. Push this project to a GitHub repository.
+2. In Streamlit Community Cloud, choose **Create app** and select the
+   repository and branch.
+3. Set the app's main file to `chatbot.py`.
+4. Deploy. Streamlit Community Cloud installs the package listed in
+   `requirements.txt`.
